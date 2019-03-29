@@ -19,5 +19,6 @@ if err != nil {
 	log.Fatal(err)
 }
 
-log.Printf("Status Code: %d\nResource Count: %d\n", wrapper.StatusCode, len(products))
+log.Println("Status Code:", wrapper.StatusCode)
+log.Println("Resource Count:", len(products))
 ```
