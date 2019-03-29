@@ -5,7 +5,7 @@ You can also use your own logging instrumentation by passing in a function to ha
 ```golang
 
 handler := func(client *gomo.Client, msg interface{}) {
-client.CustomLogger(func)
+client.CustomLogger(handler)
 
 client.Log("Your message")
 ```
