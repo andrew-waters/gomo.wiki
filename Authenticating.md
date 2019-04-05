@@ -1,4 +1,4 @@
-## Instantiate a client with client credentials
+## Instantiate with client credentials
 
 ```golang
 client := gomo.NewClient(
@@ -12,7 +12,7 @@ if err := client.Authenticate(); err != nil {
 }
 ```
 
-## Instantiate a client implicitly
+## Instantiate implicitly
 
 ```golang
 client := gomo.NewClient(
